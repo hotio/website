@@ -17,20 +17,20 @@
     ]
   },
   "release": {
-    "commit_message": "Modified: meta.json",
-    "commit_sha": "f2e986d3179d781fed8e3772d85cc1ce8b201a1c",
+    "commit_message": "update test url",
+    "commit_sha": "572b8c04103eb2deed529ad4d9611f995b782d35",
     "description": "Releases",
     "hide": false,
-    "last_updated": "2026-11-27T23:08:57.000Z",
-    "last_updated_url": "https://github.com/hotio/qbitmanage/actions/runs/46080827645",
+    "last_updated": "2026-11-29T11:26:53.000Z",
+    "last_updated_url": "https://github.com/hotio/qbitmanage/actions/runs/46257288680",
     "tags": [
       "latest",
       "release",
-      "release-f2e986d",
-      "release-4.15.0",
-      "release-v4",
-      "release-v4.15",
-      "release-v4.15.0"
+      "release-572b8c0",
+      "release-5.0.0",
+      "release-v5",
+      "release-v5.0",
+      "release-v5.0.0"
     ]
   }
 }
