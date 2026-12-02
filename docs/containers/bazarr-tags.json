@@ -1,16 +1,16 @@
 {
   "nightly": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "a1230e4d2981ae36d615367e66ef1f9e379a3e59",
+    "commit_sha": "63baa281ac7f5de163603cedcf45ec432ebe9d6b",
     "description": "Pre-releases",
     "hide": false,
-    "last_updated": "2026-11-30T14:59:31.000Z",
-    "last_updated_url": "https://github.com/hotio/bazarr/actions/runs/46445111145",
+    "last_updated": "2026-12-02T01:34:40.000Z",
+    "last_updated_url": "https://github.com/hotio/bazarr/actions/runs/46788332859",
     "tags": [
       "",
       "nightly",
-      "nightly-a1230e4",
-      "nightly-1.6.3-beta.44",
+      "nightly-63baa28",
+      "nightly-1.6.3-beta.45",
       "nightly-v1",
       "nightly-v1.6",
       "nightly-v1.6.3"
