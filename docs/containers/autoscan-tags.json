@@ -1,15 +1,15 @@
 {
   "nightly": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "909dd998449d35186d99d007dc1a7faaa8e2bdaa",
+    "commit_sha": "4273308487952424859d401563fe30ea78d75918",
     "description": "Every commit to master",
     "hide": false,
-    "last_updated": "2026-12-01T18:47:22.000Z",
-    "last_updated_url": "https://github.com/hotio/autoscan/actions/runs/46718828681",
+    "last_updated": "2026-12-02T15:28:53.000Z",
+    "last_updated_url": "https://github.com/hotio/autoscan/actions/runs/46915100085",
     "tags": [
       "",
       "nightly",
-      "nightly-909dd99",
+      "nightly-4273308",
       "nightly-1d41f4b47ede7531ecc24944bfcaf88db10c2ba7",
       "",
       "",
