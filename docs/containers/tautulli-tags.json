@@ -1,15 +1,15 @@
 {
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "82288b7e9403e17b2f53eb5d4a1c919062c70e6d",
+    "commit_sha": "ff2317cc70d9df79729061982df6b98980a5ca89",
     "description": "Releases",
     "hide": false,
-    "last_updated": "2026-12-02T05:04:09.000Z",
-    "last_updated_url": "https://github.com/hotio/tautulli/actions/runs/46814387731",
+    "last_updated": "2026-12-03T05:42:37.000Z",
+    "last_updated_url": "https://github.com/hotio/tautulli/actions/runs/47044562753",
     "tags": [
       "latest",
       "release",
-      "release-82288b7",
+      "release-ff2317c",
       "release-2.19.1",
       "release-v2",
       "release-v2.19",
