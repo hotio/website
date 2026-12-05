@@ -1,15 +1,15 @@
 {
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "748ca6c4ebd660490051e0dccc8b507e9a03019e",
+    "commit_sha": "15bb7eb6401b271fe2ad6ce30f42ff7a1d81ade6",
     "description": "Releases",
     "hide": false,
-    "last_updated": "2026-12-03T08:29:20.000Z",
-    "last_updated_url": "https://github.com/hotio/requestrr/actions/runs/47066958154",
+    "last_updated": "2026-12-05T21:08:48.000Z",
+    "last_updated_url": "https://github.com/hotio/requestrr/actions/runs/47569485088",
     "tags": [
       "latest",
       "release",
-      "release-748ca6c",
+      "release-15bb7eb",
       "release-2.1.11",
       "release-v2",
       "release-v2.1",
