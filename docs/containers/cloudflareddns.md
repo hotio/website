@@ -18,7 +18,7 @@ title: hotio/cloudflareddns
       </tr>
     </thead>
     <tbody id="tags-table-body">
-<tr><td><div class="tag-decoration-latest">latest</div><div id="tag11741" onclick="CopyToClipboard('tag11741');return false;" class="tag-decoration">release</div><div id="tag1853" onclick="CopyToClipboard('tag1853');return false;" class="tag-decoration">release-a53a4fa</div></td><td></td><td><a href="https://github.com/hotio/cloudflareddns/commit/a53a4fa66e8f827b8ad8240a7712eed3aec65feb" target="_blank">Modified: meta.json</a></td><td><a href="https://github.com/hotio/cloudflareddns/actions/runs/46877853596" target="_blank">2026-12-02 12:06:49</a></td></tr>
+<tr><td><div class="tag-decoration-latest">latest</div><div id="tag29263" onclick="CopyToClipboard('tag29263');return false;" class="tag-decoration">release</div><div id="tag31172" onclick="CopyToClipboard('tag31172');return false;" class="tag-decoration">release-83c104f</div></td><td></td><td><a href="https://github.com/hotio/cloudflareddns/commit/83c104f754573f018b7e2433c83cb7e00886a5cd" target="_blank">Modified: meta.json</a></td><td><a href="https://github.com/hotio/cloudflareddns/actions/runs/47549028824" target="_blank">2026-12-05 17:38:34</a></td></tr>
 </tbody>
   </table>
 </div>
