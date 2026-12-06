@@ -18,19 +18,19 @@
   },
   "testing": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "49f5f46cb6012d927a0c44db7b8a1e3f9601e6f3",
+    "commit_sha": "ac9b8e623053d657620a9a67e75fff97a6f03b54",
     "description": "Pre-releases",
     "hide": false,
-    "last_updated": "2026-12-05T17:37:34.000Z",
-    "last_updated_url": "https://github.com/hotio/jackett/actions/runs/47548936330",
+    "last_updated": "2026-12-06T14:15:53.000Z",
+    "last_updated_url": "https://github.com/hotio/jackett/actions/runs/47659810523",
     "tags": [
       "",
       "testing",
-      "testing-49f5f46",
-      "testing-0.25.97",
+      "testing-ac9b8e6",
+      "testing-0.25.103",
       "testing-v0",
       "testing-v0.25",
-      "testing-v0.25.97"
+      "testing-v0.25.103"
     ]
   }
 }
