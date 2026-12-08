@@ -1,16 +1,16 @@
 {
   "nightly": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "dae23bf0f70e7d1a795efbd7b55b92a913719b09",
+    "commit_sha": "52b1035793064f4fa1b24bcc231f071a6c4014db",
     "description": "develop/v5-nightly",
     "hide": false,
-    "last_updated": "2026-12-05T21:06:36.000Z",
-    "last_updated_url": "https://github.com/hotio/sonarr/actions/runs/47569270736",
+    "last_updated": "2026-12-08T00:19:55.000Z",
+    "last_updated_url": "https://github.com/hotio/sonarr/actions/runs/47952748119",
     "tags": [
       "",
       "nightly",
-      "nightly-dae23bf",
-      "nightly-5.0.0.3041",
+      "nightly-52b1035",
+      "nightly-5.0.0.3119",
       "",
       "",
       ""
