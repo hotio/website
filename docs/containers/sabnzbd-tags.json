@@ -1,16 +1,16 @@
 {
   "nightly": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "fd992dd7d9dcbb961194987d195fc242f57797cd",
+    "commit_sha": "d5cdda0645e8f8da9f0b00c8da74bcd7660229bf",
     "description": "Every commit to develop",
     "hide": false,
-    "last_updated": "2026-12-07T23:36:12.000Z",
-    "last_updated_url": "https://github.com/hotio/sabnzbd/actions/runs/47945967158",
+    "last_updated": "2026-12-08T09:53:46.000Z",
+    "last_updated_url": "https://github.com/hotio/sabnzbd/actions/runs/48034082534",
     "tags": [
       "",
       "nightly",
-      "nightly-fd992dd",
-      "nightly-560dc9718d8f13da13520811da1995b8c6a0eef7",
+      "nightly-d5cdda0",
+      "nightly-2dda9c00f5ec1fb084506f1fee077385d620b4ed",
       "",
       "",
       ""
