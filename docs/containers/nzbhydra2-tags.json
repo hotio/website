@@ -1,15 +1,15 @@
 {
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "c3ff36a2509712fdcbe722e5c8fb8a307f7a97b8",
+    "commit_sha": "1245970873bd03f2eba6b48a1be1cbc95f932460",
     "description": "Releases",
     "hide": false,
-    "last_updated": "2026-12-07T23:34:52.000Z",
-    "last_updated_url": "https://github.com/hotio/nzbhydra2/actions/runs/47945744227",
+    "last_updated": "2026-12-08T09:49:58.000Z",
+    "last_updated_url": "https://github.com/hotio/nzbhydra2/actions/runs/48033438247",
     "tags": [
       "latest",
       "release",
-      "release-c3ff36a",
+      "release-1245970",
       "release-9.4.0",
       "release-v9",
       "release-v9.4",
