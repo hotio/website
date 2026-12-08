@@ -18,19 +18,19 @@
   },
   "testing": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "4fdd9bd532d902d9a83866ce96234269b5f9400f",
+    "commit_sha": "8e59b65c29a61afcda2a3d40b53c6193bf542bfe",
     "description": "Pre-releases",
     "hide": false,
-    "last_updated": "2026-12-05T20:58:13.000Z",
-    "last_updated_url": "https://github.com/hotio/tautulli/actions/runs/47568461553",
+    "last_updated": "2026-12-08T08:44:51.000Z",
+    "last_updated_url": "https://github.com/hotio/tautulli/actions/runs/48022528181",
     "tags": [
       "",
       "testing",
-      "testing-4fdd9bd",
-      "testing-2.19.1",
+      "testing-8e59b65",
+      "testing-2.19.2",
       "testing-v2",
       "testing-v2.19",
-      "testing-v2.19.1"
+      "testing-v2.19.2"
     ]
   }
 }
