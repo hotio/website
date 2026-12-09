@@ -1,15 +1,15 @@
 {
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "7d88d4a4cd05fa3fd6c30de3586fcf053fb1252f",
+    "commit_sha": "29ef9196a86d745810738de825d7af970a4cd7a4",
     "description": "Releases",
     "hide": false,
-    "last_updated": "2026-12-05T19:47:13.000Z",
-    "last_updated_url": "https://github.com/hotio/nzbget/actions/runs/47561590508",
+    "last_updated": "2026-12-09T21:57:54.000Z",
+    "last_updated_url": "https://github.com/hotio/nzbget/actions/runs/48414988653",
     "tags": [
       "latest",
       "release",
-      "release-7d88d4a",
+      "release-29ef919",
       "release-26.3",
       "",
       "",
