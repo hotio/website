@@ -35,16 +35,16 @@
   },
   "testing": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "110f3ca6954129979d72f19957d541a9b26168a7",
+    "commit_sha": "742e3eabf74addb875e8b5faec67106cc9e15040",
     "description": "Pre-releases",
     "hide": false,
-    "last_updated": "2026-12-05T19:05:13.000Z",
-    "last_updated_url": "https://github.com/hotio/sabnzbd/actions/runs/47557518699",
+    "last_updated": "2026-12-09T06:26:42.000Z",
+    "last_updated_url": "https://github.com/hotio/sabnzbd/actions/runs/48243793664",
     "tags": [
       "",
       "testing",
-      "testing-110f3ca",
-      "testing-5.2.0RC3",
+      "testing-742e3ea",
+      "testing-5.2.0RC4",
       "",
       "",
       ""
