@@ -1,15 +1,15 @@
 {
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "f8606dabf9c75bfba2ace6576a7f4ad68ae4fcdb",
+    "commit_sha": "20c9f9f2e7b8236275c728b58d8eee0a637b62a7",
     "description": "Stable",
     "hide": false,
-    "last_updated": "2026-12-09T05:28:04.000Z",
-    "last_updated_url": "https://github.com/hotio/plex/actions/runs/48236229075",
+    "last_updated": "2026-12-09T20:30:51.000Z",
+    "last_updated_url": "https://github.com/hotio/plex/actions/runs/48398535151",
     "tags": [
       "latest",
       "release",
-      "release-f8606da",
+      "release-20c9f9f",
       "release-1.43.6.11212-fa660d0cd",
       "",
       "",
