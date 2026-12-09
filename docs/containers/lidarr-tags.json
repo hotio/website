@@ -35,16 +35,16 @@
   },
   "testing": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "c8d591143fe1e6969a15493d60d1f0aa5af15d2e",
+    "commit_sha": "663bcfe8753ca063bcecff88c02587593c143f43",
     "description": "develop",
     "hide": false,
-    "last_updated": "2026-12-05T23:05:10.000Z",
-    "last_updated_url": "https://github.com/hotio/lidarr/actions/runs/47580476021",
+    "last_updated": "2026-12-09T20:28:25.000Z",
+    "last_updated_url": "https://github.com/hotio/lidarr/actions/runs/48398058028",
     "tags": [
       "",
       "testing",
-      "testing-c8d5911",
-      "testing-3.2.1.5196",
+      "testing-663bcfe",
+      "testing-4.0.0.5292",
       "",
       "",
       ""
