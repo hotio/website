@@ -17,16 +17,16 @@
     ]
   },
   "release": {
-    "commit_message": "Modified: meta.json",
-    "commit_sha": "e2e8a07767c62f3e95baeae7c088a249a0e4c8c8",
+    "commit_message": "Modified: packages.txt",
+    "commit_sha": "b4cf0850f688cd6f6e11906c7a17a7964bc3da45",
     "description": "Releases",
     "hide": false,
-    "last_updated": "2026-12-09T16:03:59.000Z",
-    "last_updated_url": "https://github.com/hotio/bazarr/actions/runs/48344263451",
+    "last_updated": "2026-12-10T23:48:14.000Z",
+    "last_updated_url": "https://github.com/hotio/bazarr/actions/runs/48675847706",
     "tags": [
       "latest",
       "release",
-      "release-e2e8a07",
+      "release-b4cf085",
       "release-1.6.2",
       "release-v1",
       "release-v1.6",
