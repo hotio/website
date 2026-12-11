@@ -1,15 +1,15 @@
 {
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "f529635bff9e797306b7d71074c6ab50e3e176b0",
+    "commit_sha": "8ea27000f4e023f47bcfc517b63f28eff574a8f0",
     "description": "Releases",
     "hide": false,
-    "last_updated": "2026-12-09T22:57:26.000Z",
-    "last_updated_url": "https://github.com/hotio/rflood/actions/runs/48425625674",
+    "last_updated": "2026-12-11T22:41:51.000Z",
+    "last_updated_url": "https://github.com/hotio/rflood/actions/runs/48891369215",
     "tags": [
       "latest",
       "release",
-      "release-f529635",
+      "release-8ea2700",
       "release-0.16.29",
       "release-v0",
       "release-v0.16",
