@@ -1,15 +1,15 @@
 {
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "95aca1be32adb679494cc3a0417f0f4528b46e61",
+    "commit_sha": "d256812c64eb1706a40d2d31aca2be069cae759d",
     "description": "Releases",
     "hide": false,
-    "last_updated": "2026-12-09T16:01:49.000Z",
-    "last_updated_url": "https://github.com/hotio/caddy/actions/runs/48343799850",
+    "last_updated": "2026-12-11T14:01:39.000Z",
+    "last_updated_url": "https://github.com/hotio/caddy/actions/runs/48797956816",
     "tags": [
       "latest",
       "release",
-      "release-95aca1b",
+      "release-d256812",
       "release-2.11.9",
       "release-v2",
       "release-v2.11",
