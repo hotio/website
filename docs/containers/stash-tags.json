@@ -1,15 +1,15 @@
 {
   "nightly": {
-    "commit_message": "Modified: packages.txt",
-    "commit_sha": "443465617ae55edc7165db9b9e0de3cd15f590c0",
+    "commit_message": "Modified: meta.json",
+    "commit_sha": "213634b2b36c297b15ebd50ffdf0c54d09d7ff0e",
     "description": "Unstable",
     "hide": false,
-    "last_updated": "2026-12-12T03:49:20.000Z",
-    "last_updated_url": "https://github.com/hotio/stash/actions/runs/48927260663",
+    "last_updated": "2026-12-12T19:02:06.000Z",
+    "last_updated_url": "https://github.com/hotio/stash/actions/runs/49013617733",
     "tags": [
       "",
       "nightly",
-      "nightly-4434656",
+      "nightly-213634b",
       "nightly-8777c0beed0605b4620341fb9de9a6467132f1b3",
       "",
       "",
