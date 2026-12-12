@@ -18,8 +18,8 @@ title: hotio/base
       </tr>
     </thead>
     <tbody id="tags-table-body">
-<tr><td><div id="tag4363" onclick="CopyToClipboard('tag4363');return false;" class="tag-decoration">alpinevpn</div><div id="tag18134" onclick="CopyToClipboard('tag18134');return false;" class="tag-decoration">alpinevpn-4606ea8</div></td><td>Alpine 3.23</td><td><a href="https://github.com/hotio/base/commit/4606ea8e485200d822180ebb135ed41a7dc9284e" target="_blank">Modified: packages.txt</a></td><td><a href="https://github.com/hotio/base/actions/runs/48766009262" target="_blank">2026-12-11 10:41:11</a></td></tr>
-<tr><td><div id="tag11144" onclick="CopyToClipboard('tag11144');return false;" class="tag-decoration">noblevpn</div><div id="tag1626" onclick="CopyToClipboard('tag1626');return false;" class="tag-decoration">noblevpn-f9200e4</div></td><td>Ubuntu 24.04</td><td><a href="https://github.com/hotio/base/commit/f9200e43fd07f4d814db06a857526f5e3f21c911" target="_blank">Modified: packages.txt</a></td><td><a href="https://github.com/hotio/base/actions/runs/48474313055" target="_blank">2026-12-10 04:45:07</a></td></tr>
+<tr><td><div id="tag4393" onclick="CopyToClipboard('tag4393');return false;" class="tag-decoration">alpinevpn</div><div id="tag5350" onclick="CopyToClipboard('tag5350');return false;" class="tag-decoration">alpinevpn-4606ea8</div></td><td>Alpine 3.23</td><td><a href="https://github.com/hotio/base/commit/4606ea8e485200d822180ebb135ed41a7dc9284e" target="_blank">Modified: packages.txt</a></td><td><a href="https://github.com/hotio/base/actions/runs/48766009262" target="_blank">2026-12-11 10:41:11</a></td></tr>
+<tr><td><div id="tag6087" onclick="CopyToClipboard('tag6087');return false;" class="tag-decoration">noblevpn</div><div id="tag1566" onclick="CopyToClipboard('tag1566');return false;" class="tag-decoration">noblevpn-cc0986a</div></td><td>Ubuntu 24.04</td><td><a href="https://github.com/hotio/base/commit/cc0986a9847f3cc49adfdd08510da3b1b9ba148e" target="_blank">Modified: packages.txt</a></td><td><a href="https://github.com/hotio/base/actions/runs/48927222122" target="_blank">2026-12-12 03:48:54</a></td></tr>
 </tbody>
   </table>
 </div>
