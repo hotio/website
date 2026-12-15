@@ -1,15 +1,15 @@
 {
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "926bb878afde1cbac0ad119267211410ee9af518",
+    "commit_sha": "dc0de5f91cf86c1f6c3caad4b9dad7aa624fb2ad",
     "description": "Stable",
     "hide": false,
-    "last_updated": "2026-12-11T22:46:25.000Z",
-    "last_updated_url": "https://github.com/hotio/duplicacy/actions/runs/48892059446",
+    "last_updated": "2026-12-15T06:01:14.000Z",
+    "last_updated_url": "https://github.com/hotio/duplicacy/actions/runs/49475721032",
     "tags": [
       "latest",
       "release",
-      "release-926bb87",
+      "release-dc0de5f",
       "release-1.8.3",
       "release-v1",
       "release-v1.8",
