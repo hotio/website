@@ -1,15 +1,15 @@
 {
   "nightly": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "a2ef0b5305c845dda19ced5bc35a19fc554bed9c",
+    "commit_sha": "0fabd21978f9a223a3cf75187805ec9e709420ad",
     "description": "Unstable",
     "hide": false,
-    "last_updated": "2026-12-16T06:17:26.000Z",
-    "last_updated_url": "https://github.com/hotio/jellyfin/actions/runs/49733554861",
+    "last_updated": "2026-12-16T23:42:59.000Z",
+    "last_updated_url": "https://github.com/hotio/jellyfin/actions/runs/49934293248",
     "tags": [
       "",
       "nightly",
-      "nightly-a2ef0b5",
+      "nightly-0fabd21",
       "nightly-2026121421",
       "",
       "",
