@@ -17,16 +17,16 @@
     ]
   },
   "noblevpn": {
-    "commit_message": "Modified: meta.json",
-    "commit_sha": "f7323fd574ba37ad0afd4e4c8c0b98a14875768d",
+    "commit_message": "Modified: meta.json, packages.txt",
+    "commit_sha": "02d721759bf322f64406ed8457208059960a24bd",
     "description": "Ubuntu 24.04",
     "hide": false,
-    "last_updated": "2026-12-14T14:59:07.000Z",
-    "last_updated_url": "https://github.com/hotio/base/actions/runs/49315712113",
+    "last_updated": "2026-12-16T05:18:49.000Z",
+    "last_updated_url": "https://github.com/hotio/base/actions/runs/49725392908",
     "tags": [
       "",
       "noblevpn",
-      "noblevpn-f7323fd",
+      "noblevpn-02d7217",
       "",
       "",
       "",
