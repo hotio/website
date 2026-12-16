@@ -1,15 +1,15 @@
 {
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "080b68236dc24a846a7cd7f523900c78d9daa811",
+    "commit_sha": "60ac2945463df23e0e3601d9e3a14d397e77d435",
     "description": "Releases",
     "hide": false,
-    "last_updated": "2026-12-15T05:51:04.000Z",
-    "last_updated_url": "https://github.com/hotio/doplarr/actions/runs/49474332522",
+    "last_updated": "2026-12-16T21:29:42.000Z",
+    "last_updated_url": "https://github.com/hotio/doplarr/actions/runs/49909530618",
     "tags": [
       "latest",
       "release",
-      "release-080b682",
+      "release-60ac294",
       "release-4.7.0",
       "release-v4",
       "release-v4.7",
