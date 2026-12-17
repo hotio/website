@@ -1,15 +1,15 @@
 {
   "nightly": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "bdd7c452d33d3c65efa8382b2de5848f45e1f515",
+    "commit_sha": "8585f7029092f3c68e6d4332621165fa32f53830",
     "description": "nightly",
     "hide": false,
-    "last_updated": "2026-12-16T22:52:28.000Z",
-    "last_updated_url": "https://github.com/hotio/radarr/actions/runs/49925460060",
+    "last_updated": "2026-12-17T02:58:16.000Z",
+    "last_updated_url": "https://github.com/hotio/radarr/actions/runs/49963678385",
     "tags": [
       "",
       "nightly",
-      "nightly-bdd7c45",
+      "nightly-8585f70",
       "nightly-7.1.2.11085",
       "",
       "",
