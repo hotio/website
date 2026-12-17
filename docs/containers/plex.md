@@ -20,7 +20,7 @@ title: hotio/plex
       </tr>
     </thead>
     <tbody id="tags-table-body">
-<tr><td><div class="tag-decoration-latest">latest</div><div id="tag15624" onclick="CopyToClipboard('tag15624');return false;" class="tag-decoration">release</div><div id="tag27638" onclick="CopyToClipboard('tag27638');return false;" class="tag-decoration">release-8691c08</div><div id="tag22679" onclick="CopyToClipboard('tag22679');return false;" class="tag-decoration">release-1.43.6.11212-fa660d0cd</div></td><td>Stable</td><td><a href="https://github.com/hotio/plex/commit/8691c08ce471db09e9013232a14023e6512e26da" target="_blank">Modified: meta.json</a></td><td><a href="https://github.com/hotio/plex/actions/runs/49794493371" target="_blank">2026-12-16 12:16:41</a></td></tr>
+<tr><td><div class="tag-decoration-latest">latest</div><div id="tag20236" onclick="CopyToClipboard('tag20236');return false;" class="tag-decoration">release</div><div id="tag29862" onclick="CopyToClipboard('tag29862');return false;" class="tag-decoration">release-68d927d</div><div id="tag29277" onclick="CopyToClipboard('tag29277');return false;" class="tag-decoration">release-1.43.6.11212-fa660d0cd</div></td><td>Stable</td><td><a href="https://github.com/hotio/plex/commit/68d927d32e0574b93a48b0b13d0157036b9e3eaa" target="_blank">Modified: meta.json</a></td><td><a href="https://github.com/hotio/plex/actions/runs/49956875629" target="_blank">2026-12-17 02:09:37</a></td></tr>
 </tbody>
   </table>
 </div>
