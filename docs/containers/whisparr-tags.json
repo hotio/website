@@ -1,14 +1,14 @@
 {
   "v2": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "09d3d347f1c24394e5754dd9e5b0a84e41a43694",
+    "commit_sha": "fdb9c13fee8d3f467ef3fbfa1eb95e0cd6aa1a3b",
     "description": "v2",
-    "last_updated": "2026-12-17T01:11:17.000Z",
-    "last_updated_url": "https://github.com/hotio/whisparr/actions/runs/49948323878",
+    "last_updated": "2026-12-18T02:59:11.000Z",
+    "last_updated_url": "https://github.com/hotio/whisparr/actions/runs/50213604291",
     "tags": [
       "latest",
       "v2",
-      "v2-09d3d34",
+      "v2-fdb9c13",
       "v2-2.3.0-release.455",
       "v2-v2",
       "v2-v2.3",
