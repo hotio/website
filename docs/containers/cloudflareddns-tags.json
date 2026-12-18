@@ -1,15 +1,15 @@
 {
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "88dbaab8819fcb337b11ac0ea78c25c2a89f5147",
+    "commit_sha": "3fe5a1c7602bed83a8337faaf8ca9a07e2c91848",
     "description": "",
     "hide": false,
-    "last_updated": "2026-12-18T01:07:17.000Z",
-    "last_updated_url": "https://github.com/hotio/cloudflareddns/actions/runs/50198415881",
+    "last_updated": "2026-12-18T19:24:13.000Z",
+    "last_updated_url": "https://github.com/hotio/cloudflareddns/actions/runs/50370945871",
     "tags": [
       "latest",
       "release",
-      "release-88dbaab",
+      "release-3fe5a1c",
       "",
       "",
       "",
