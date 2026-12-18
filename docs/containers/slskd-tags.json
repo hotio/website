@@ -1,14 +1,14 @@
 {
   "nightly": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "67ad910c72182bab4a6bf2be0b656148dda4d60a",
+    "commit_sha": "553f88f8826b9b8b1b5bbca4279cfe30f9930c67",
     "description": "Canary releases",
-    "last_updated": "2026-12-17T02:11:06.000Z",
-    "last_updated_url": "https://github.com/hotio/slskd/actions/runs/49957096109",
+    "last_updated": "2026-12-18T01:21:26.000Z",
+    "last_updated_url": "https://github.com/hotio/slskd/actions/runs/50200424622",
     "tags": [
       "",
       "nightly",
-      "nightly-67ad910",
+      "nightly-553f88f",
       "nightly-0.26.2.65534-8ae1a1af",
       "",
       "",
