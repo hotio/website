@@ -20,7 +20,7 @@ title: hotio/nzbget
       </tr>
     </thead>
     <tbody id="tags-table-body">
-<tr><td><div class="tag-decoration-latest">latest</div><div id="tag23597" onclick="CopyToClipboard('tag23597');return false;" class="tag-decoration">release</div><div id="tag27485" onclick="CopyToClipboard('tag27485');return false;" class="tag-decoration">release-cd21723</div><div id="tag25570" onclick="CopyToClipboard('tag25570');return false;" class="tag-decoration">release-26.3</div></td><td>Releases</td><td><a href="https://github.com/hotio/nzbget/commit/cd21723ade425a587fcdd5e63e43aae8ff1e7e34" target="_blank">Modified: meta.json</a></td><td><a href="https://github.com/hotio/nzbget/actions/runs/50189364083" target="_blank">2026-12-18 00:07:10</a></td></tr>
+<tr><td><div class="tag-decoration-latest">latest</div><div id="tag26752" onclick="CopyToClipboard('tag26752');return false;" class="tag-decoration">release</div><div id="tag27166" onclick="CopyToClipboard('tag27166');return false;" class="tag-decoration">release-301e3ce</div><div id="tag10332" onclick="CopyToClipboard('tag10332');return false;" class="tag-decoration">release-26.3</div></td><td>Releases</td><td><a href="https://github.com/hotio/nzbget/commit/301e3cefac0390d26d47da669c7513661e48148a" target="_blank">Modified: meta.json</a></td><td><a href="https://github.com/hotio/nzbget/actions/runs/50361945395" target="_blank">2026-12-18 18:34:34</a></td></tr>
 </tbody>
   </table>
 </div>
