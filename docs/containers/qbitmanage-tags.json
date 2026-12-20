@@ -1,16 +1,16 @@
 {
   "nightly": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "56111e2cceb4244e60b6e5317d5a83482757790d",
+    "commit_sha": "baec5492bf57fe206bfa84963c5c0d4ed8e8c536",
     "description": "Every commit to develop",
     "hide": false,
-    "last_updated": "2026-12-19T03:34:27.000Z",
-    "last_updated_url": "https://github.com/hotio/qbitmanage/actions/runs/50438375603",
+    "last_updated": "2026-12-20T07:29:56.000Z",
+    "last_updated_url": "https://github.com/hotio/qbitmanage/actions/runs/50596669543",
     "tags": [
       "",
       "nightly",
-      "nightly-56111e2",
-      "nightly-68b91e11cc21762fbb26c969d0eea7413a3470ee",
+      "nightly-baec549",
+      "nightly-74d42414afc09e4216dbfa046f6322df11cb5120",
       "",
       "",
       ""
