@@ -1,16 +1,16 @@
 {
   "nightly": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "422c901b868c0a4b0dffc6189505f1791a24201f",
+    "commit_sha": "a42798c4aaa2eadcdc5fdc20dc9c38d629172dcb",
     "description": "Every commit to develop",
     "hide": false,
-    "last_updated": "2026-12-20T11:57:16.000Z",
-    "last_updated_url": "https://github.com/hotio/seerr/actions/runs/50621979600",
+    "last_updated": "2026-12-20T17:08:58.000Z",
+    "last_updated_url": "https://github.com/hotio/seerr/actions/runs/50654723371",
     "tags": [
       "",
       "nightly",
-      "nightly-422c901",
-      "nightly-5949dbda151bd4f7e300c9e7c767d2d40844911b",
+      "nightly-a42798c",
+      "nightly-324893f75b22a1d5821d4dc8e39b2de3d8bd5771",
       "",
       "",
       ""
