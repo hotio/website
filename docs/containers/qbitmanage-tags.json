@@ -1,16 +1,16 @@
 {
   "nightly": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "e3b191254f6d61ef4bfcc44ef6613e02a729064a",
+    "commit_sha": "baec5492bf57fe206bfa84963c5c0d4ed8e8c536",
     "description": "Every commit to develop",
     "hide": false,
-    "last_updated": "2026-12-12T04:58:11.000Z",
-    "last_updated_url": "https://github.com/hotio/qbitmanage/actions/runs/48933620786",
+    "last_updated": "2026-12-20T07:29:56.000Z",
+    "last_updated_url": "https://github.com/hotio/qbitmanage/actions/runs/50596669543",
     "tags": [
       "",
       "nightly",
-      "nightly-e3b1912",
-      "nightly-b448714445041e773e23926b2ff24f77ccaf1e8d",
+      "nightly-baec549",
+      "nightly-74d42414afc09e4216dbfa046f6322df11cb5120",
       "",
       "",
       ""
@@ -18,15 +18,15 @@
   },
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "4d11868f19664741ff7cd875167fbdf2c6c547ce",
+    "commit_sha": "84643a84caa734083d10d2c48a12581bfdac42cc",
     "description": "Releases",
     "hide": false,
-    "last_updated": "2026-12-11T11:20:43.000Z",
-    "last_updated_url": "https://github.com/hotio/qbitmanage/actions/runs/48772191444",
+    "last_updated": "2026-12-18T19:27:15.000Z",
+    "last_updated_url": "https://github.com/hotio/qbitmanage/actions/runs/50371478057",
     "tags": [
       "latest",
       "release",
-      "release-4d11868",
+      "release-84643a8",
       "release-5.0.0",
       "release-v5",
       "release-v5.0",

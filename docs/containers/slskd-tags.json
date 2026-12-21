@@ -1,15 +1,15 @@
 {
   "nightly": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "ef6e1725b2084ec408bdc90d29380b5bedeae486",
+    "commit_sha": "643d8bf00276dd3d7e7f064699373509d19336c7",
     "description": "Canary releases",
-    "last_updated": "2026-12-11T20:41:05.000Z",
-    "last_updated_url": "https://github.com/hotio/slskd/actions/runs/48871395888",
+    "last_updated": "2026-12-18T19:38:54.000Z",
+    "last_updated_url": "https://github.com/hotio/slskd/actions/runs/50373561981",
     "tags": [
       "",
       "nightly",
-      "nightly-ef6e172",
-      "nightly-0.26.2.65534-0550d110",
+      "nightly-643d8bf",
+      "nightly-0.26.2.65534-8ae1a1af",
       "",
       "",
       ""
@@ -17,15 +17,15 @@
   },
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "52991b566791834e6283c221f90aded6b0deadfb",
+    "commit_sha": "c6c546343965491467a5c6a4c79526d5112835f1",
     "description": "Releases",
     "hide": false,
-    "last_updated": "2026-12-11T20:41:05.000Z",
-    "last_updated_url": "https://github.com/hotio/slskd/actions/runs/48871396372",
+    "last_updated": "2026-12-18T19:38:54.000Z",
+    "last_updated_url": "https://github.com/hotio/slskd/actions/runs/50373561264",
     "tags": [
       "latest",
       "release",
-      "release-52991b5",
+      "release-c6c5463",
       "release-0.26.2",
       "release-v0",
       "release-v0.26",

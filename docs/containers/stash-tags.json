@@ -1,36 +1,36 @@
 {
   "nightly": {
-    "commit_message": "Modified: packages.txt",
-    "commit_sha": "443465617ae55edc7165db9b9e0de3cd15f590c0",
+    "commit_message": "Modified: meta.json",
+    "commit_sha": "52c99874bac5494a6dd956fab76444567a9bd2eb",
     "description": "Unstable",
     "hide": false,
-    "last_updated": "2026-12-12T03:49:20.000Z",
-    "last_updated_url": "https://github.com/hotio/stash/actions/runs/48927260663",
+    "last_updated": "2026-12-18T12:00:17.000Z",
+    "last_updated_url": "https://github.com/hotio/stash/actions/runs/50290814899",
     "tags": [
       "",
       "nightly",
-      "nightly-4434656",
-      "nightly-8777c0beed0605b4620341fb9de9a6467132f1b3",
+      "nightly-52c9987",
+      "nightly-1f8b89651abfbba38cd8ac304a551640887a1286",
       "",
       "",
       ""
     ]
   },
   "release": {
-    "commit_message": "Modified: packages.txt",
-    "commit_sha": "37d467cb608aec2fdadf4d8126552b7671f93614",
+    "commit_message": "Modified: meta.json",
+    "commit_sha": "20db39ed9907caedbfb28df5385c4433d9cdf5b3",
     "description": "Releases",
     "hide": false,
-    "last_updated": "2026-12-12T03:49:08.000Z",
-    "last_updated_url": "https://github.com/hotio/stash/actions/runs/48927244626",
+    "last_updated": "2026-12-18T12:00:26.000Z",
+    "last_updated_url": "https://github.com/hotio/stash/actions/runs/50290840205",
     "tags": [
       "latest",
       "release",
-      "release-37d467c",
-      "release-0.32.0",
+      "release-20db39e",
+      "release-0.32.1",
       "release-v0",
       "release-v0.32",
-      "release-v0.32.0"
+      "release-v0.32.1"
     ]
   }
 }

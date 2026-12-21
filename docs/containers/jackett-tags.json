@@ -1,36 +1,36 @@
 {
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "5d4178882bccda879781f952f590c05f90139327",
+    "commit_sha": "2e2a752e0293b6ce08e13b22b6dedd1aa10cf244",
     "description": "Releases",
     "hide": false,
-    "last_updated": "2026-12-12T03:52:49.000Z",
-    "last_updated_url": "https://github.com/hotio/jackett/actions/runs/48927593075",
+    "last_updated": "2026-12-20T07:25:25.000Z",
+    "last_updated_url": "https://github.com/hotio/jackett/actions/runs/50596300840",
     "tags": [
       "latest",
       "release",
-      "release-5d41788",
-      "release-0.25.136",
+      "release-2e2a752",
+      "release-0.25.225",
       "release-v0",
       "release-v0.25",
-      "release-v0.25.136"
+      "release-v0.25.225"
     ]
   },
   "testing": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "2845f28491276edee587e6070b3f160b0e332c27",
+    "commit_sha": "8e3ae91d436d6cb72985b7c84b7474d6a009ba0e",
     "description": "Pre-releases",
     "hide": false,
-    "last_updated": "2026-12-12T03:52:37.000Z",
-    "last_updated_url": "https://github.com/hotio/jackett/actions/runs/48927572937",
+    "last_updated": "2026-12-20T07:25:15.000Z",
+    "last_updated_url": "https://github.com/hotio/jackett/actions/runs/50596286768",
     "tags": [
       "",
       "testing",
-      "testing-2845f28",
-      "testing-0.25.136",
+      "testing-8e3ae91",
+      "testing-0.25.225",
       "testing-v0",
       "testing-v0.25",
-      "testing-v0.25.136"
+      "testing-v0.25.225"
     ]
   }
 }

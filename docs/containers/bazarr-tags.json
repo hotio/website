@@ -1,36 +1,36 @@
 {
   "nightly": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "6dfdc31a0dd281390988cfba8493ffb94c49fb6d",
+    "commit_sha": "4b8c67a794e94464e4755b1bb54c358ed0f40368",
     "description": "Pre-releases",
     "hide": false,
-    "last_updated": "2026-12-12T07:26:17.000Z",
-    "last_updated_url": "https://github.com/hotio/bazarr/actions/runs/48946923745",
+    "last_updated": "2026-12-20T10:37:55.000Z",
+    "last_updated_url": "https://github.com/hotio/bazarr/actions/runs/50614357943",
     "tags": [
       "",
       "nightly",
-      "nightly-6dfdc31",
-      "nightly-1.6.3-beta.54",
+      "nightly-4b8c67a",
+      "nightly-1.6.4-beta.6",
       "nightly-v1",
       "nightly-v1.6",
-      "nightly-v1.6.3"
+      "nightly-v1.6.4"
     ]
   },
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "fd9c90dd44b973380cf3abbf3c6587bb011501ae",
+    "commit_sha": "f11835bf25ff181237a05019dcb0bb4fc0469cbd",
     "description": "Releases",
     "hide": false,
-    "last_updated": "2026-12-11T14:06:35.000Z",
-    "last_updated_url": "https://github.com/hotio/bazarr/actions/runs/48798832459",
+    "last_updated": "2026-12-18T20:57:53.000Z",
+    "last_updated_url": "https://github.com/hotio/bazarr/actions/runs/50386940980",
     "tags": [
       "latest",
       "release",
-      "release-fd9c90d",
-      "release-1.6.2",
+      "release-f11835b",
+      "release-1.6.3",
       "release-v1",
       "release-v1.6",
-      "release-v1.6.2"
+      "release-v1.6.3"
     ]
   }
 }

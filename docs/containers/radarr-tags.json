@@ -1,16 +1,16 @@
 {
   "nightly": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "38ff904fd1e3d00ce5b57929ead105356058a912",
+    "commit_sha": "03a9087565cc7a447c57d3cb5082181892e4f777",
     "description": "nightly",
     "hide": false,
-    "last_updated": "2026-12-12T00:07:03.000Z",
-    "last_updated_url": "https://github.com/hotio/radarr/actions/runs/48903311959",
+    "last_updated": "2026-12-20T05:51:42.000Z",
+    "last_updated_url": "https://github.com/hotio/radarr/actions/runs/50588066167",
     "tags": [
       "",
       "nightly",
-      "nightly-38ff904",
-      "nightly-7.1.2.11046",
+      "nightly-03a9087",
+      "nightly-7.1.2.11099",
       "",
       "",
       ""
@@ -18,15 +18,15 @@
   },
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "907967fd42cbbbb83a004ef3dcfb669f68340ba6",
+    "commit_sha": "5238afb7d2f357559b43f7322b81d6e2125a091a",
     "description": "master",
     "hide": false,
-    "last_updated": "2026-12-12T00:07:00.000Z",
-    "last_updated_url": "https://github.com/hotio/radarr/actions/runs/48903306057",
+    "last_updated": "2026-12-18T18:36:01.000Z",
+    "last_updated_url": "https://github.com/hotio/radarr/actions/runs/50362210555",
     "tags": [
       "latest",
       "release",
-      "release-907967f",
+      "release-5238afb",
       "release-7.0.3.10918",
       "",
       "",
@@ -35,16 +35,16 @@
   },
   "testing": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "1daeaf81e70229b93c26957ebcae99f3ed1e0db5",
+    "commit_sha": "8450f9d06530ce83078466c759377fd04c90302b",
     "description": "develop",
     "hide": false,
-    "last_updated": "2026-12-12T00:06:59.000Z",
-    "last_updated_url": "https://github.com/hotio/radarr/actions/runs/48903304433",
+    "last_updated": "2026-12-18T18:36:03.000Z",
+    "last_updated_url": "https://github.com/hotio/radarr/actions/runs/50362218932",
     "tags": [
       "",
       "testing",
-      "testing-1daeaf8",
-      "testing-7.1.0.10948",
+      "testing-8450f9d",
+      "testing-7.1.1.11035",
       "",
       "",
       ""

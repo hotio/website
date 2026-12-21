@@ -1,16 +1,16 @@
 {
   "nightly": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "c2db78c0f5fe655f8cde59fa731283ea7787e5b8",
+    "commit_sha": "a42798c4aaa2eadcdc5fdc20dc9c38d629172dcb",
     "description": "Every commit to develop",
     "hide": false,
-    "last_updated": "2026-12-11T14:22:48.000Z",
-    "last_updated_url": "https://github.com/hotio/seerr/actions/runs/48801712627",
+    "last_updated": "2026-12-20T17:08:58.000Z",
+    "last_updated_url": "https://github.com/hotio/seerr/actions/runs/50654723371",
     "tags": [
       "",
       "nightly",
-      "nightly-c2db78c",
-      "nightly-a60e1da63d94d28c417141ce49eeb25faaaf4b5a",
+      "nightly-a42798c",
+      "nightly-324893f75b22a1d5821d4dc8e39b2de3d8bd5771",
       "",
       "",
       ""
@@ -18,15 +18,15 @@
   },
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "3379b615112fe35370b216df74a3ca2273adfb93",
+    "commit_sha": "c5d00e9d07dcebc336bfda9766cc4a06ec6a20a7",
     "description": "Releases",
     "hide": false,
-    "last_updated": "2026-12-11T14:22:53.000Z",
-    "last_updated_url": "https://github.com/hotio/seerr/actions/runs/48801726859",
+    "last_updated": "2026-12-18T17:31:54.000Z",
+    "last_updated_url": "https://github.com/hotio/seerr/actions/runs/50350370268",
     "tags": [
       "latest",
       "release",
-      "release-3379b61",
+      "release-c5d00e9",
       "release-3.5.2",
       "release-v3",
       "release-v3.5",
