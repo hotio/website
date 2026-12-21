@@ -18,19 +18,19 @@
   },
   "testing": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "f2a211617dd9b46d4d0bea2a68b908bcc076b70a",
+    "commit_sha": "1ac6b6ea90cf044dd780aa3d6491667a403b4d37",
     "description": "Pre-releases",
     "hide": false,
-    "last_updated": "2026-12-18T06:13:55.000Z",
-    "last_updated_url": "https://github.com/hotio/nzbhydra2/actions/runs/50238312736",
+    "last_updated": "2026-12-21T16:37:54.000Z",
+    "last_updated_url": "https://github.com/hotio/nzbhydra2/actions/runs/50848201745",
     "tags": [
       "",
       "testing",
-      "testing-f2a2116",
-      "testing-9.5.0",
+      "testing-1ac6b6e",
+      "testing-9.6.0",
       "testing-v9",
-      "testing-v9.5",
-      "testing-v9.5.0"
+      "testing-v9.6",
+      "testing-v9.6.0"
     ]
   }
 }
