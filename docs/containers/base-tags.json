@@ -1,15 +1,15 @@
 {
   "alpinevpn": {
     "commit_message": "Modified: packages.txt",
-    "commit_sha": "0de3a744a8814933c3c40d21f9a73241deb0b66a",
+    "commit_sha": "60399c3b500443960e794bf9be174cbfe816e81d",
     "description": "Alpine 3.23",
     "hide": false,
-    "last_updated": "2026-12-21T23:20:06.000Z",
-    "last_updated_url": "https://github.com/hotio/base/actions/runs/50923899563",
+    "last_updated": "2026-12-23T11:56:50.000Z",
+    "last_updated_url": "https://github.com/hotio/base/actions/runs/51326278151",
     "tags": [
       "",
       "alpinevpn",
-      "alpinevpn-0de3a74",
+      "alpinevpn-60399c3",
       "",
       "",
       "",
