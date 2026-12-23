@@ -1,15 +1,15 @@
 {
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "63489a95ae96dafc99f607147f365564f2a2f6df",
+    "commit_sha": "8b573acd8bdb856892ac5626a31d519590f379cf",
     "description": "Releases",
     "hide": false,
-    "last_updated": "2026-12-22T15:40:52.000Z",
-    "last_updated_url": "https://github.com/hotio/qui/actions/runs/51098864348",
+    "last_updated": "2026-12-23T16:24:19.000Z",
+    "last_updated_url": "https://github.com/hotio/qui/actions/runs/51381052536",
     "tags": [
       "latest",
       "release",
-      "release-63489a9",
+      "release-8b573ac",
       "release-1.40.0",
       "release-v1",
       "release-v1.40",
