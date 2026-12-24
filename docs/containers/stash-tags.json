@@ -17,16 +17,16 @@
     ]
   },
   "release": {
-    "commit_message": "Modified: packages.txt",
-    "commit_sha": "57c0294c3d800d6085b4915511e962d06a0cb90f",
+    "commit_message": "Modified: meta.json",
+    "commit_sha": "2b84b2c9ff628735dee941973a83f4cee5969fd1",
     "description": "Releases",
     "hide": false,
-    "last_updated": "2026-12-23T18:33:31.000Z",
-    "last_updated_url": "https://github.com/hotio/stash/actions/runs/51408005203",
+    "last_updated": "2026-12-24T11:01:30.000Z",
+    "last_updated_url": "https://github.com/hotio/stash/actions/runs/51571080602",
     "tags": [
       "latest",
       "release",
-      "release-57c0294",
+      "release-2b84b2c",
       "release-0.32.1",
       "release-v0",
       "release-v0.32",
