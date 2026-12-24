@@ -35,16 +35,16 @@
   },
   "testing": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "06e23c872914d6e70bfd968fb523ee2839e172d6",
+    "commit_sha": "c33d898b053f6d911086cedcdae2fe1a65e51c6f",
     "description": "develop",
     "hide": false,
-    "last_updated": "2026-12-23T14:41:49.000Z",
-    "last_updated_url": "https://github.com/hotio/radarr/actions/runs/51359015851",
+    "last_updated": "2026-12-24T21:48:23.000Z",
+    "last_updated_url": "https://github.com/hotio/radarr/actions/runs/51672900989",
     "tags": [
       "",
       "testing",
-      "testing-06e23c8",
-      "testing-7.1.1.11035",
+      "testing-c33d898",
+      "testing-7.1.2.11103",
       "",
       "",
       ""
