@@ -17,16 +17,16 @@
     ]
   },
   "release": {
-    "commit_message": "Modified: packages.txt",
-    "commit_sha": "c3d29852222bfbec3738c2410694e3f977f694a4",
+    "commit_message": "Modified: meta.json",
+    "commit_sha": "2c5e98ad6231642e0a78d823108d4a5c3ae78c94",
     "description": "master",
     "hide": false,
-    "last_updated": "2026-12-25T09:50:09.000Z",
-    "last_updated_url": "https://github.com/hotio/radarr/actions/runs/51765790245",
+    "last_updated": "2026-12-26T06:01:12.000Z",
+    "last_updated_url": "https://github.com/hotio/radarr/actions/runs/51906403629",
     "tags": [
       "latest",
       "release",
-      "release-c3d2985",
+      "release-2c5e98a",
       "release-7.1.2.11103",
       "",
       "",
