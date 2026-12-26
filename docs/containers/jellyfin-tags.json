@@ -17,16 +17,16 @@
     ]
   },
   "release": {
-    "commit_message": "update to Ubuntu 26.04",
-    "commit_sha": "ec7ea3b3398f716843837737102721b64ca9fec6",
+    "commit_message": "Modified: packages.txt",
+    "commit_sha": "ada94ccecde49af4be5e393ae5e5e0fdc91c6cf4",
     "description": "Stable",
     "hide": false,
-    "last_updated": "2026-12-26T05:31:17.000Z",
-    "last_updated_url": "https://github.com/hotio/jellyfin/actions/runs/51903338149",
+    "last_updated": "2026-12-26T19:52:52.000Z",
+    "last_updated_url": "https://github.com/hotio/jellyfin/actions/runs/52000031192",
     "tags": [
       "latest",
       "release",
-      "release-ec7ea3b",
+      "release-ada94cc",
       "release-12.4",
       "",
       "",
