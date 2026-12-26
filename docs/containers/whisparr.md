@@ -9,6 +9,7 @@ title: hotio/whisparr
 
 [:octicons-link-16: Upstream Project v2](https://github.com/whisparr/whisparr){ class="header-links" target="_blank" rel="noopener" }  
 [:octicons-link-16: Upstream Project v3](https://github.com/whisparr/whisparr-eros){ class="header-links" target="_blank" rel="noopener" }  
+[:octicons-link-16: Upstream Project v5](https://github.com/whisparr/whisparr-next){ class="header-links" target="_blank" rel="noopener" }  
 
 <div id="tags-table">
   <table>
