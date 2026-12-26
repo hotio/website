@@ -1,15 +1,15 @@
 {
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "d48701a889298e72988e3778cb226f0bb27be4fe",
+    "commit_sha": "a7d9e819943d8042b3590c03682bde496f8e3e0f",
     "description": "Releases",
     "hide": false,
-    "last_updated": "2026-12-24T22:32:41.000Z",
-    "last_updated_url": "https://github.com/hotio/qbittorrent/actions/runs/51679003988",
+    "last_updated": "2026-12-26T06:49:30.000Z",
+    "last_updated_url": "https://github.com/hotio/qbittorrent/actions/runs/51911497723",
     "tags": [
       "latest",
       "release",
-      "release-d48701a",
+      "release-a7d9e81",
       "release-5.3.2",
       "release-v5",
       "release-v5.3",
