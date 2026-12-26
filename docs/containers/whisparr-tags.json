@@ -63,5 +63,21 @@
       "v3-develop-v3.6",
       "v3-develop-v3.6.6"
     ]
+  },
+  "v5-develop": {
+    "commit_message": "release v5-develop",
+    "commit_sha": "97112bfb02d467e58342d57853bbacb6408c2af6",
+    "description": "next-develop",
+    "last_updated": "2026-12-26T04:12:06.000Z",
+    "last_updated_url": "https://github.com/hotio/whisparr/actions/runs/51895056098",
+    "tags": [
+      "",
+      "v5-develop",
+      "v5-develop-97112bf",
+      "v5-develop-5.0.0-develop.484",
+      "v5-develop-v5",
+      "v5-develop-v5.0",
+      "v5-develop-v5.0.0"
+    ]
   }
 }
