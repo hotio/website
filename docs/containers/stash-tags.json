@@ -1,15 +1,15 @@
 {
   "nightly": {
-    "commit_message": "Modified: meta.json",
-    "commit_sha": "10cb291cc09403f18f82ece22b4f3b577bff03e4",
+    "commit_message": "update to Ubuntu 26.04",
+    "commit_sha": "27f41bad572986ac603ee5c7663c540bc235c5fa",
     "description": "Unstable",
     "hide": false,
-    "last_updated": "2026-12-24T22:30:28.000Z",
-    "last_updated_url": "https://github.com/hotio/stash/actions/runs/51678695031",
+    "last_updated": "2026-12-26T05:46:10.000Z",
+    "last_updated_url": "https://github.com/hotio/stash/actions/runs/51904870762",
     "tags": [
       "",
       "nightly",
-      "nightly-10cb291",
+      "nightly-27f41ba",
       "nightly-5720c0cf5c1296f9a1acac111b176c31c6e825a0",
       "",
       "",
