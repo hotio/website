@@ -17,16 +17,16 @@
     ]
   },
   "release": {
-    "commit_message": "Modified: meta.json",
-    "commit_sha": "45ce1853a87b0446e5dd73904a766e11e11d9384",
+    "commit_message": "Modified: packages.txt",
+    "commit_sha": "75033d2df440660fc9bcd70e3c27de7bed90d55c",
     "description": "master",
     "hide": false,
-    "last_updated": "2026-12-26T06:50:05.000Z",
-    "last_updated_url": "https://github.com/hotio/prowlarr/actions/runs/51911556600",
+    "last_updated": "2026-12-26T07:57:21.000Z",
+    "last_updated_url": "https://github.com/hotio/prowlarr/actions/runs/51918550310",
     "tags": [
       "latest",
       "release",
-      "release-45ce185",
+      "release-75033d2",
       "release-3.2.1.5871",
       "",
       "",
