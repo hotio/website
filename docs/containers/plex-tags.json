@@ -1,15 +1,15 @@
 {
   "release": {
-    "commit_message": "Modified: meta.json",
-    "commit_sha": "535c992ec3a17bfaec082f523c93326ffccf3b7a",
+    "commit_message": "update to Ubuntu 26.04",
+    "commit_sha": "6d529f6a4606e6638025e310d498c0225e921b88",
     "description": "Stable",
     "hide": false,
-    "last_updated": "2026-12-24T21:55:07.000Z",
-    "last_updated_url": "https://github.com/hotio/plex/actions/runs/51673815452",
+    "last_updated": "2026-12-26T05:41:05.000Z",
+    "last_updated_url": "https://github.com/hotio/plex/actions/runs/51904345034",
     "tags": [
       "latest",
       "release",
-      "release-535c992",
+      "release-6d529f6",
       "release-1.43.6.11212-fa660d0cd",
       "",
       "",
