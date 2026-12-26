@@ -17,16 +17,16 @@
     ]
   },
   "release": {
-    "commit_message": "update to Ubuntu 26.04",
-    "commit_sha": "8f3756cf31302ce832e5b7803ce70cfb355a63e0",
+    "commit_message": "Modified: packages.txt",
+    "commit_sha": "cf7d86304333409b4b3f5ae7324ead8bf0c0bbe7",
     "description": "Releases",
     "hide": false,
-    "last_updated": "2026-12-26T05:47:53.000Z",
-    "last_updated_url": "https://github.com/hotio/stash/actions/runs/51905043539",
+    "last_updated": "2026-12-26T07:55:15.000Z",
+    "last_updated_url": "https://github.com/hotio/stash/actions/runs/51918345362",
     "tags": [
       "latest",
       "release",
-      "release-8f3756c",
+      "release-cf7d863",
       "release-0.32.1",
       "release-v0",
       "release-v0.32",
