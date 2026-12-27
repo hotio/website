@@ -20,7 +20,7 @@ title: hotio/plex
       </tr>
     </thead>
     <tbody id="tags-table-body">
-<tr><td><div class="tag-decoration-latest">latest</div><div id="tag3291" onclick="CopyToClipboard('tag3291');return false;" class="tag-decoration">release</div><div id="tag18621" onclick="CopyToClipboard('tag18621');return false;" class="tag-decoration">release-6d529f6</div><div id="tag31759" onclick="CopyToClipboard('tag31759');return false;" class="tag-decoration">release-1.43.6.11212-fa660d0cd</div></td><td>Stable</td><td><a href="https://github.com/hotio/plex/commit/6d529f6a4606e6638025e310d498c0225e921b88" target="_blank">update to Ubuntu 26.04</a></td><td><a href="https://github.com/hotio/plex/actions/runs/51904345034" target="_blank">2026-12-26 05:41:05</a></td></tr>
+<tr><td><div class="tag-decoration-latest">latest</div><div id="tag22663" onclick="CopyToClipboard('tag22663');return false;" class="tag-decoration">release</div><div id="tag29293" onclick="CopyToClipboard('tag29293');return false;" class="tag-decoration">release-6931bde</div><div id="tag24571" onclick="CopyToClipboard('tag24571');return false;" class="tag-decoration">release-1.43.6.11212-fa660d0cd</div></td><td>Stable</td><td><a href="https://github.com/hotio/plex/commit/6931bdeecd67104e230dcad330972df1252f6ce9" target="_blank">Modified: packages.txt</a></td><td><a href="https://github.com/hotio/plex/actions/runs/52072042401" target="_blank">2026-12-27 06:58:50</a></td></tr>
 </tbody>
   </table>
 </div>
