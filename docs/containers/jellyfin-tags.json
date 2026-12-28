@@ -1,15 +1,15 @@
 {
   "nightly": {
-    "commit_message": "update to Ubuntu 26.04",
-    "commit_sha": "8eab7a79262050b8a390ce1e16d20f22b91ba0ca",
+    "commit_message": "Modified: packages.txt",
+    "commit_sha": "758ec2409d201538b31f36dccca22351da9466e0",
     "description": "Unstable",
     "hide": false,
-    "last_updated": "2026-12-26T05:34:59.000Z",
-    "last_updated_url": "https://github.com/hotio/jellyfin/actions/runs/51903717139",
+    "last_updated": "2026-12-28T20:32:49.000Z",
+    "last_updated_url": "https://github.com/hotio/jellyfin/actions/runs/52379939578",
     "tags": [
       "",
       "nightly",
-      "nightly-8eab7a7",
+      "nightly-758ec24",
       "nightly-2026122112",
       "",
       "",
