@@ -17,16 +17,16 @@
     ]
   },
   "testing": {
-    "commit_message": "update to Ubuntu 26.04",
-    "commit_sha": "fb8ba1182354c89e27fb69dbd6ae0b0b39e95484",
+    "commit_message": "Modified: meta.json, packages.txt",
+    "commit_sha": "ba2f2a4e0d2825a89a8f3748fe3c7af796b7c0ab",
     "description": "Pre-releases",
     "hide": false,
-    "last_updated": "2026-12-26T05:38:08.000Z",
-    "last_updated_url": "https://github.com/hotio/nzbhydra2/actions/runs/51904043349",
+    "last_updated": "2026-12-29T21:44:05.000Z",
+    "last_updated_url": "https://github.com/hotio/nzbhydra2/actions/runs/52620275448",
     "tags": [
       "",
       "testing",
-      "testing-fb8ba11",
+      "testing-ba2f2a4",
       "testing-9.6.0",
       "testing-v9",
       "testing-v9.6",
