@@ -66,15 +66,15 @@
   },
   "v5-develop": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "aa3bb993b81fa16982c15c8f7029c4690d089042",
+    "commit_sha": "7f90e08884d6fc5e9a2a25fd6087f76d8d14c7aa",
     "description": "next-develop",
-    "last_updated": "2026-12-29T02:40:58.000Z",
-    "last_updated_url": "https://github.com/hotio/whisparr/actions/runs/52434966136",
+    "last_updated": "2026-12-29T10:11:57.000Z",
+    "last_updated_url": "https://github.com/hotio/whisparr/actions/runs/52498420638",
     "tags": [
       "",
       "v5-develop",
-      "v5-develop-aa3bb99",
-      "v5-develop-5.0.0-develop.514",
+      "v5-develop-7f90e08",
+      "v5-develop-5.0.0-develop.531",
       "v5-develop-v5",
       "v5-develop-v5.0",
       "v5-develop-v5.0.0"
