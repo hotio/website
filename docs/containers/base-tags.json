@@ -34,15 +34,15 @@
     ]
   },
   "resolutevpn": {
-    "commit_message": "Update to Ubuntu 26.04",
-    "commit_sha": "004b45511819d1871eea3447d67b147b62c924d4",
+    "commit_message": "Modified: packages.txt",
+    "commit_sha": "f5f749940a6dd3f2a1dd3161ae8f472929abfacb",
     "description": "Ubuntu 26.04",
-    "last_updated": "2026-12-26T04:58:30.000Z",
-    "last_updated_url": "https://github.com/hotio/base/actions/runs/51899885579",
+    "last_updated": "2026-12-29T18:22:41.000Z",
+    "last_updated_url": "https://github.com/hotio/base/actions/runs/52584870442",
     "tags": [
       "",
       "resolutevpn",
-      "resolutevpn-004b455",
+      "resolutevpn-f5f7499",
       "",
       "",
       "",
