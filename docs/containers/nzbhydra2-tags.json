@@ -1,15 +1,15 @@
 {
   "release": {
-    "commit_message": "update to Ubuntu 26.04",
-    "commit_sha": "3d4ffa8f7e609528c85b5d0b05174da1176f5cf6",
+    "commit_message": "Modified: meta.json, packages.txt",
+    "commit_sha": "90240f9f9a0c331cd7b3a542455f58ee3ddfdfc3",
     "description": "Releases",
     "hide": false,
-    "last_updated": "2026-12-26T05:38:35.000Z",
-    "last_updated_url": "https://github.com/hotio/nzbhydra2/actions/runs/51904087829",
+    "last_updated": "2026-12-29T21:44:01.000Z",
+    "last_updated_url": "https://github.com/hotio/nzbhydra2/actions/runs/52620266540",
     "tags": [
       "latest",
       "release",
-      "release-3d4ffa8",
+      "release-90240f9",
       "release-9.6.0",
       "release-v9",
       "release-v9.6",
