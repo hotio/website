@@ -18,19 +18,19 @@
   },
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "569c08463c3cc4c774400887eaff904e7c0b59dc",
+    "commit_sha": "5a4a247740fb15dccc573a801bd96495b35c787c",
     "description": "Releases",
     "hide": false,
-    "last_updated": "2026-12-30T07:37:16.000Z",
-    "last_updated_url": "https://github.com/hotio/sabnzbd/actions/runs/52704500661",
+    "last_updated": "2026-12-30T15:46:21.000Z",
+    "last_updated_url": "https://github.com/hotio/sabnzbd/actions/runs/52784166205",
     "tags": [
       "latest",
       "release",
-      "release-569c084",
-      "release-5.2.0",
+      "release-5a4a247",
+      "release-5.2.1",
       "release-v5",
       "release-v5.2",
-      "release-v5.2.0"
+      "release-v5.2.1"
     ]
   },
   "testing": {
