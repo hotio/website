@@ -1,16 +1,16 @@
 {
   "nightly": {
-    "commit_message": "Modified: meta.json, packages.txt",
-    "commit_sha": "a18292aaa616ddd26f0172b2ad338bbad2d60882",
+    "commit_message": "Modified: meta.json",
+    "commit_sha": "9f4c182c7bdb5826351dd050c2b2e159d799d49c",
     "description": "nightly",
     "hide": false,
-    "last_updated": "2026-12-28T01:49:12.000Z",
-    "last_updated_url": "https://github.com/hotio/prowlarr/actions/runs/52204929944",
+    "last_updated": "2026-12-30T00:00:23.000Z",
+    "last_updated_url": "https://github.com/hotio/prowlarr/actions/runs/52641743096",
     "tags": [
       "",
       "nightly",
-      "nightly-a18292a",
-      "nightly-3.3.0.5898",
+      "nightly-9f4c182",
+      "nightly-3.3.0.5906",
       "",
       "",
       ""
