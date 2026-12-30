@@ -17,16 +17,16 @@
     ]
   },
   "testing": {
-    "commit_message": "Modified: meta.json, packages.txt",
-    "commit_sha": "511b1f84da79aeb4e51e8c1f1db0efdd96bd254b",
+    "commit_message": "Modified: meta.json",
+    "commit_sha": "0d6212b2201fd9dec70f5e195c0bd425e95b1cd7",
     "description": "Latest",
     "hide": false,
-    "last_updated": "2026-12-30T08:56:24.000Z",
-    "last_updated_url": "https://github.com/hotio/duplicacy/actions/runs/52716224342",
+    "last_updated": "2026-12-30T22:39:13.000Z",
+    "last_updated_url": "https://github.com/hotio/duplicacy/actions/runs/52854799504",
     "tags": [
       "",
       "testing",
-      "testing-511b1f8",
+      "testing-0d6212b",
       "testing-1.8.3",
       "testing-v1",
       "testing-v1.8",
