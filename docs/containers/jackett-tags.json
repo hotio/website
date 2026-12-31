@@ -1,19 +1,19 @@
 {
   "release": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "33aa9f8c8322133b82ff29e2de1a247c45d33f14",
+    "commit_sha": "187b4205d6871be0e94c8731d7e1d31bd1aa925c",
     "description": "Releases",
     "hide": false,
-    "last_updated": "2026-12-30T22:35:59.000Z",
-    "last_updated_url": "https://github.com/hotio/jackett/actions/runs/52854325742",
+    "last_updated": "2026-12-31T11:47:06.000Z",
+    "last_updated_url": "https://github.com/hotio/jackett/actions/runs/52958968928",
     "tags": [
       "latest",
       "release",
-      "release-33aa9f8",
-      "release-0.25.360",
+      "release-187b420",
+      "release-0.25.388",
       "release-v0",
       "release-v0.25",
-      "release-v0.25.360"
+      "release-v0.25.388"
     ]
   },
   "testing": {
