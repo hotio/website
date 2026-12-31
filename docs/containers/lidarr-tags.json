@@ -1,16 +1,16 @@
 {
   "nightly": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "12c62be9dd9d43efbd37856da15a61dd7ba1c79d",
+    "commit_sha": "6c9d3014e4d5d5e071bed93fabeeba86392141cb",
     "description": "nightly",
     "hide": false,
-    "last_updated": "2026-12-30T19:19:12.000Z",
-    "last_updated_url": "https://github.com/hotio/lidarr/actions/runs/52822013380",
+    "last_updated": "2026-12-31T00:58:00.000Z",
+    "last_updated_url": "https://github.com/hotio/lidarr/actions/runs/52874752925",
     "tags": [
       "",
       "nightly",
-      "nightly-12c62be",
-      "nightly-4.0.0.5383",
+      "nightly-6c9d301",
+      "nightly-4.0.0.5385",
       "",
       "",
       ""
