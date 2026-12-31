@@ -107,6 +107,7 @@ nav:
     - containers/nzbhydra2.md
     - containers/plex.md
     - containers/prowlarr.md
+    - containers/pulsarr.md
     - containers/qbitmanage.md
     - containers/qbittorrent.md
     - containers/qui.md
