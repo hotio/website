@@ -35,14 +35,14 @@
   },
   "resolutevpn": {
     "commit_message": "Modified: packages.txt",
-    "commit_sha": "f5f749940a6dd3f2a1dd3161ae8f472929abfacb",
+    "commit_sha": "c3eb27092c3bf33acd89745f1ad2f719e5f5bdc2",
     "description": "Ubuntu 26.04",
-    "last_updated": "2026-12-29T18:22:41.000Z",
-    "last_updated_url": "https://github.com/hotio/base/actions/runs/52584870442",
+    "last_updated": "2026-12-31T15:50:51.000Z",
+    "last_updated_url": "https://github.com/hotio/base/actions/runs/52994053451",
     "tags": [
       "",
       "resolutevpn",
-      "resolutevpn-f5f7499",
+      "resolutevpn-c3eb270",
       "",
       "",
       "",
