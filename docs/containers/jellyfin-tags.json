@@ -17,16 +17,16 @@
     ]
   },
   "release": {
-    "commit_message": "Modified: meta.json, packages.txt",
-    "commit_sha": "dcbdf3c43bbf98dc7b38967a4923f167a8c9b51c",
+    "commit_message": "Modified: meta.json",
+    "commit_sha": "a86aad570b599717f06a05a60c955a45749e48b9",
     "description": "Stable",
     "hide": false,
-    "last_updated": "2026-12-29T19:34:22.000Z",
-    "last_updated_url": "https://github.com/hotio/jellyfin/actions/runs/52597698698",
+    "last_updated": "2026-12-31T19:24:05.000Z",
+    "last_updated_url": "https://github.com/hotio/jellyfin/actions/runs/53024854883",
     "tags": [
       "latest",
       "release",
-      "release-dcbdf3c",
+      "release-a86aad5",
       "release-12.4",
       "",
       "",
