@@ -50,14 +50,14 @@
   },
   "v3-develop": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "9d4188e5e83f795e99d85ad4f16f9645d6c5ffbb",
+    "commit_sha": "8da5a0fd529cd1318bb34e4431905753e3b8f2b2",
     "description": "eros-develop",
-    "last_updated": "2026-12-30T04:59:56.000Z",
-    "last_updated_url": "https://github.com/hotio/whisparr/actions/runs/52683185240",
+    "last_updated": "2026-12-31T00:52:26.000Z",
+    "last_updated_url": "https://github.com/hotio/whisparr/actions/runs/52874022702",
     "tags": [
       "",
       "v3-develop",
-      "v3-develop-9d4188e",
+      "v3-develop-8da5a0f",
       "v3-develop-3.6.6-develop.1954",
       "v3-develop-v3",
       "v3-develop-v3.6",
