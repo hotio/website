@@ -17,14 +17,14 @@
   },
   "v2-develop": {
     "commit_message": "Modified: meta.json",
-    "commit_sha": "82d9ecce8914f33cec20b2d32e4540bc37562e6d",
+    "commit_sha": "bffb53cd889b2c9ef1cb7e2fe89264305e3dfe3e",
     "description": "v2-develop",
-    "last_updated": "2026-12-30T05:00:10.000Z",
-    "last_updated_url": "https://github.com/hotio/whisparr/actions/runs/52683218421",
+    "last_updated": "2026-12-31T00:52:21.000Z",
+    "last_updated_url": "https://github.com/hotio/whisparr/actions/runs/52874011132",
     "tags": [
       "",
       "v2-develop",
-      "v2-develop-82d9ecc",
+      "v2-develop-bffb53c",
       "v2-develop-2.3.0-develop.453",
       "v2-develop-v2",
       "v2-develop-v2.3",
