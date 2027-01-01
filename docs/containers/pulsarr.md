@@ -39,7 +39,6 @@ title: hotio/pulsarr
         -e TZ="Etc/UTC" \
         -e WEBUI_PORTS="3003/tcp" \ #(3)!
         -v /<host_folder_config>:/config \
-        -v /<host_folder_data>:/data \
         ghcr.io/hotio/pulsarr
     ```
 
@@ -62,7 +61,6 @@ title: hotio/pulsarr
           - WEBUI_PORTS=3003/tcp #(3)!
         volumes:
           - /<host_folder_config>:/config
-          - /<host_folder_data>:/data
     ```
 
     --8<-- "includes/annotations.md"
