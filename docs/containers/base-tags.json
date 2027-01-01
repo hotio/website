@@ -34,15 +34,15 @@
     ]
   },
   "resolutevpn": {
-    "commit_message": "Modified: packages.txt",
-    "commit_sha": "c3eb27092c3bf33acd89745f1ad2f719e5f5bdc2",
+    "commit_message": "try all found PIA servers, see pull request #32 and #33",
+    "commit_sha": "65596a5f8a4104e269301f7e1f7f405cc108fd2f",
     "description": "Ubuntu 26.04",
-    "last_updated": "2026-12-31T15:50:51.000Z",
-    "last_updated_url": "https://github.com/hotio/base/actions/runs/52994053451",
+    "last_updated": "2027-01-01T05:15:02.000Z",
+    "last_updated_url": "https://github.com/hotio/base/actions/runs/53093204272",
     "tags": [
       "",
       "resolutevpn",
-      "resolutevpn-c3eb270",
+      "resolutevpn-65596a5",
       "",
       "",
       "",
