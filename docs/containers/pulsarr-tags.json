@@ -1,0 +1,18 @@
+{
+  "release": {
+    "commit_message": "update test url",
+    "commit_sha": "fe267e00299abb58b873c7775ca9cd2d79d79a8a",
+    "description": "Releases",
+    "last_updated": "2026-12-31T23:26:11.000Z",
+    "last_updated_url": "https://github.com/hotio/pulsarr/actions/runs/53055264040",
+    "tags": [
+      "latest",
+      "release",
+      "release-fe267e0",
+      "release-1.2.0",
+      "release-v1",
+      "release-v1.2",
+      "release-v1.2.0"
+    ]
+  }
+}
