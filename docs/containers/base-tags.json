@@ -1,15 +1,15 @@
 {
   "alpinevpn": {
-    "commit_message": "Modified: packages.txt",
-    "commit_sha": "ac786413aa7ab6f524902bf82956342f5ec06506",
+    "commit_message": "try all found PIA servers, see pull request #32 and #33",
+    "commit_sha": "908fb2fd14dfae09d8f3c7906e8ad83c7f0097de",
     "description": "Alpine 3.25",
     "hide": false,
-    "last_updated": "2026-12-30T19:58:08.000Z",
-    "last_updated_url": "https://github.com/hotio/base/actions/runs/52828628846",
+    "last_updated": "2027-01-01T05:14:39.000Z",
+    "last_updated_url": "https://github.com/hotio/base/actions/runs/53093158409",
     "tags": [
       "",
       "alpinevpn",
-      "alpinevpn-ac78641",
+      "alpinevpn-908fb2f",
       "",
       "",
       "",
