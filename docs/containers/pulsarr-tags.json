@@ -1,14 +1,14 @@
 {
   "release": {
-    "commit_message": "Modified: meta.json",
-    "commit_sha": "07760f1276cfa01f446296f70a471750476dead6",
+    "commit_message": "add tmdbApiKey",
+    "commit_sha": "1df33d6ebd96a0d6989162efc00f44a700aeabbb",
     "description": "Releases",
-    "last_updated": "2027-01-01T05:50:53.000Z",
-    "last_updated_url": "https://github.com/hotio/pulsarr/actions/runs/53096843808",
+    "last_updated": "2027-01-02T08:28:33.000Z",
+    "last_updated_url": "https://github.com/hotio/pulsarr/actions/runs/53272326891",
     "tags": [
       "latest",
       "release",
-      "release-07760f1",
+      "release-1df33d6",
       "release-1.2.0",
       "release-v1",
       "release-v1.2",
